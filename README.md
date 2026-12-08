@@ -1,4 +1,4 @@
-# 💸 ExpenseTracker & Friendship Debt Manager
+# 💸 Personalized Expense Tracker & Friendship Debt Manager
 
 ![Android](https://img.shields.io/badge/Android-Java-green.svg)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4.1-brightgreen.svg)
