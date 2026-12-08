@@ -1,0 +1,3 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Empty. DayNight parent theme in values/themes.xml will automatically pick up values-night/colors.xml -->
+</resources>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:id="@+id/llTxMain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@id/llTxAmount"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTxTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Grocery Shopping"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2D3748"/>
+
+            <TextView
+                android:id="@+id/tvTxCategoryDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Food • 2026-03-01"
+                android:textSize="12sp"
+                android:textColor="#718096"
+                android:layout_marginTop="2dp"/>
+
+            <TextView
+                android:id="@+id/tvTxNote"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Supermarket run"
+                android:textSize="12sp"
+                android:textColor="#A0AEC0"
+                android:layout_marginTop="2dp"
+                android:visibility="visible"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llTxAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:gravity="end"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTxAmount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-$45.50"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#E53E3E"/>
+
+            <TextView
+                android:id="@+id/tvTxTypeTag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EXPENSE"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#718096"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>
